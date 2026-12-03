@@ -1,0 +1,5 @@
+<h1>Settings</h1><form method="post" action="/admin/settings" class="form narrow card"><?= csrfField() ?>
+<label class="check"><input type="checkbox" name="signup_open" value="1" <?= ($cfg['signup_open'] ?? '1') === '1' ? 'checked' : '' ?>> <span>Allow new registrations</span></label>
+<label for="cert_approval">Certificate approval<select id="cert_approval" name="cert_approval"><option value="auto" <?= ($cfg['cert_approval'] ?? 'auto') === 'auto' ? 'selected' : '' ?>>Automatic</option><option value="manual" <?= ($cfg['cert_approval'] ?? '') === 'manual' ? 'selected' : '' ?>>Manual</option></select></label>
+<label>Default assessment pass mark (%)<input name="default_pass_mark" type="number" min="0" max="100" value="<?= h($cfg['default_pass_mark'] ?? '60') ?>"></label>
+<label>Certificate signatory name<input name="signatory_name" value="<?= h($cfg['signatory_name'] ?? '') ?>"></label><label>Signatory title<input name="signatory_title" value="<?= h($cfg['signatory_title'] ?? '') ?>"></label><p><button class="btn">Save settings</button></p></form>

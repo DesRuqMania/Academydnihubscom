@@ -1,0 +1,14 @@
+# Safety net: lets the site work even if the domain's document root is the
+# project folder instead of public/. If the document root is already public/,
+# this file is simply never read.
+Options -Indexes
+RewriteEngine On
+
+# Block everything that must never be reachable from the web
+RewriteRule ^\.(?!well-known) - [F,L]
+RewriteRule ^(php|database|scripts|views-php|views|lib|routes|vendor|data|node_modules|backups)(/|$) - [F,L]
+RewriteRule ^(composer\.(json|lock)|README\.md|DEPLOY-WHOGOHOST\.md)$ - [F,L]
+
+# Everything else is served from public/
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^(.*)$ public/$1 [L]

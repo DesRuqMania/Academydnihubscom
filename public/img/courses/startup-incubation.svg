@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">Startup incubation for Nigerian founders</title>
+  <desc id="desc">Founders review a business idea, customer feedback and a rising growth chart.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e6f1e9"/><stop offset="1" stop-color="#bcdac7"/></linearGradient>
+    <linearGradient id="board" x2="1" y2="1"><stop stop-color="#103f30"/><stop offset="1" stop-color="#0b5d45"/></linearGradient>
+  </defs>
+  <rect width="960" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="810" cy="107" r="56" fill="#f2a71b" opacity=".8"/>
+  <path d="M0 388 138 342l135 33 170-60 144 54 148-40 225 48v103H0Z" fill="#a2c6ae"/>
+  <rect x="298" y="73" width="453" height="271" rx="16" fill="url(#board)"/>
+  <rect x="322" y="97" width="405" height="223" rx="9" fill="#f7fbf8"/>
+  <rect x="348" y="122" width="133" height="72" rx="8" fill="#e5f1e9"/>
+  <rect x="495" y="122" width="205" height="72" rx="8" fill="#f9edcf"/>
+  <rect x="348" y="207" width="180" height="88" rx="8" fill="#f9edcf"/>
+  <rect x="542" y="207" width="158" height="88" rx="8" fill="#e5f1e9"/>
+  <circle cx="380" cy="150" r="13" fill="#1e8a5b"/><rect x="402" y="143" width="58" height="8" rx="4" fill="#0b5d45"/>
+  <rect x="366" y="169" width="93" height="6" rx="3" fill="#a7c3b0"/>
+  <path d="M517 170h158m-143-24h129" stroke="#b48b2c" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="391" cy="239" r="9" fill="#f2a71b"/><circle cx="391" cy="264" r="9" fill="#1e8a5b"/>
+  <path d="M409 239h91M409 264h72" stroke="#0b5d45" stroke-width="7" stroke-linecap="round" opacity=".5"/>
+  <path d="M564 278v-27h25v27m12 0v-47h25v47m12 0v-65h25v65" fill="#1e8a5b" opacity=".74"/>
+  <path d="m567 235 36-22 33 8 38-42" fill="none" stroke="#f2a71b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m661 179 13 0-1 13" fill="none" stroke="#f2a71b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M493 344v36m-136 0h402" stroke="#516c5d" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="207" cy="408" rx="100" ry="16" fill="#0b5d45" opacity=".15"/>
+  <path d="M139 263c0-48 24-74 63-74 40 0 63 26 63 74v27H139Z" fill="#302019"/>
+  <ellipse cx="202" cy="254" rx="43" ry="50" fill="#8a5033"/>
+  <path d="M161 239c6-40 21-59 52-59 29 0 47 18 51 47-18-1-37-11-55-27-10 15-27 28-48 39Z" fill="#332119"/>
+  <path d="m151 296-45 95h195l-38-95-32 19h-47Z" fill="#fff"/>
+  <path d="m180 307 22 19 22-19 19 84h-81Z" fill="#1e8a5b"/>
+  <path d="m260 327 47 28-10 17-59-26" fill="none" stroke="#8a5033" stroke-width="18" stroke-linecap="round"/>
+  <path d="M284 325h45v60h-45z" fill="#f2a71b" transform="rotate(13 284 325)"/>
+  <ellipse cx="810" cy="408" rx="100" ry="16" fill="#0b5d45" opacity=".15"/>
+  <path d="M753 264c0-46 23-72 60-72 39 0 61 26 61 72v23H753Z" fill="#443022"/>
+  <ellipse cx="813" cy="253" rx="42" ry="50" fill="#a66b43"/>
+  <path d="M772 235c3-43 21-62 52-62 31 0 48 20 51 53-18-2-36-14-51-31-12 17-29 30-52 40Z" fill="#38251a"/>
+  <path d="m766 291-39 99h185l-38-99-31 21h-45Z" fill="#f2a71b"/>
+  <path d="m795 303 18 18 18-18 18 87h-72Z" fill="#0b5d45"/>
+  <path d="m767 323-39 29m119-29 35 26" stroke="#a66b43" stroke-width="17" stroke-linecap="round"/>
+  <path d="M477 384h48" stroke="#f2a71b" stroke-width="8" stroke-linecap="round"/>
+</svg>

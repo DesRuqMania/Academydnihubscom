@@ -1,0 +1,154 @@
+[01-Dec-2026 23:18:35 Africa/Lagos] PDOException: could not find driver in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:18:38 Africa/Lagos] PDOException: could not find driver in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:30:31 Africa/Lagos] PDOException: could not find driver in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:30:32 Africa/Lagos] PDOException: could not find driver in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:30:33 Africa/Lagos] PDOException: could not find driver in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:37:10 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:37:11 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:42:52 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:42:54 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:43:02 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:43:03 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:50:24 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:50:25 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:50:33 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:50:34 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:52:59 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:53:00 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:56:50 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[01-Dec-2026 23:57:31 Africa/Lagos] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'dnihub1_dni_hub_academy'@'localhost' (using password: YES) in /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php:18
+Stack trace:
+#0 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(18): PDO->__construct()
+#1 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(34): db()
+#2 /home2/dnihubs1/public_html/academy.dnihubs.com/php/database.php(47): query()
+#3 /home2/dnihubs1/public_html/academy.dnihubs.com/php/bootstrap.php(8): one()
+#4 /home2/dnihubs1/public_html/academy.dnihubs.com/public/index.php(58): initializeApp()
+#5 {main}
+[02-Dec-2026 00:08:51 Africa/Lagos] Certificate rendering dependencies are missing; run composer install.
+[02-Dec-2026 00:11:08 Africa/Lagos] Certificate rendering dependencies are missing; run composer install.

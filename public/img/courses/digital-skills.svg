@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">Digital skills learning in Nasarawa</title>
+  <desc id="desc">A young Nigerian learner uses a laptop in a bright, modern workspace.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7f2eb"/><stop offset="1" stop-color="#c1dfce"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#0b5d45"/><stop offset="1" stop-color="#1e8a5b"/></linearGradient>
+  </defs>
+  <rect width="960" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="784" cy="96" r="52" fill="#f2a71b" opacity=".82"/>
+  <path d="M0 348 150 273l120 58 148-95 156 85 120-58 266 94v123H0Z" fill="#b5d3bf"/>
+  <path d="M0 389 170 330l164 55 138-65 168 65 159-56 161 55v96H0Z" fill="#84b397"/>
+  <g fill="#fff" opacity=".86">
+    <rect x="70" y="146" width="115" height="167" rx="7"/><rect x="205" y="180" width="76" height="133" rx="6"/>
+    <rect x="295" y="129" width="111" height="184" rx="7"/>
+  </g>
+  <g fill="#1e8a5b" opacity=".62">
+    <rect x="88" y="168" width="17" height="24" rx="3"/><rect x="125" y="168" width="17" height="24" rx="3"/><rect x="162" y="168" width="17" height="24" rx="3"/>
+    <rect x="88" y="210" width="17" height="24" rx="3"/><rect x="125" y="210" width="17" height="24" rx="3"/><rect x="162" y="210" width="17" height="24" rx="3"/>
+    <rect x="224" y="201" width="17" height="23" rx="3"/><rect x="253" y="201" width="17" height="23" rx="3"/><rect x="224" y="241" width="17" height="23" rx="3"/><rect x="253" y="241" width="17" height="23" rx="3"/>
+    <rect x="315" y="154" width="17" height="24" rx="3"/><rect x="352" y="154" width="17" height="24" rx="3"/><rect x="389" y="154" width="17" height="24" rx="3"/>
+    <rect x="315" y="197" width="17" height="24" rx="3"/><rect x="352" y="197" width="17" height="24" rx="3"/><rect x="389" y="197" width="17" height="24" rx="3"/>
+  </g>
+  <ellipse cx="631" cy="406" rx="177" ry="20" fill="#0b5d45" opacity=".16"/>
+  <path d="M567 244c-5-42 17-70 57-74 39-4 67 22 70 61l7 55H571Z" fill="#173f31"/>
+  <path d="M572 228c0-47 25-71 61-71 37 0 61 24 61 71v20H572Z" fill="#3c241b"/>
+  <ellipse cx="633" cy="225" rx="42" ry="51" fill="#8a5033"/>
+  <path d="M593 214c4-37 23-58 52-58 29 0 48 18 51 49-20-4-38-16-50-31-13 18-31 31-53 40Z" fill="#302019"/>
+  <path d="m585 276-61 108h218l-53-108-28 25-38 0Z" fill="#f7fbf8"/>
+  <path d="m605 286 28 26 29-26 20 98h-98Z" fill="#1e8a5b"/>
+  <path d="m523 383 219 0 29 18H491Z" fill="#45675a"/>
+  <rect x="536" y="298" width="172" height="105" rx="9" fill="#263e35"/>
+  <rect x="547" y="309" width="150" height="82" rx="4" fill="url(#screen)"/>
+  <rect x="561" y="322" width="57" height="7" rx="3" fill="#f2a71b"/>
+  <rect x="561" y="338" width="111" height="5" rx="2" fill="#d9efe1" opacity=".92"/>
+  <rect x="561" y="351" width="93" height="5" rx="2" fill="#d9efe1" opacity=".68"/>
+  <rect x="561" y="364" width="70" height="5" rx="2" fill="#d9efe1" opacity=".45"/>
+  <path d="M845 313v-80h39v80m-46 0h54M834 229h60" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <circle cx="866" cy="210" r="17" fill="#1e8a5b"/><path d="m860 203 13 7-13 7Z" fill="#fff"/>
+</svg>

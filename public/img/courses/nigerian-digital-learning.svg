@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">Digital learning in Nigeria</title>
+  <desc id="desc">A learner studies with a tablet against a green landscape inspired by Nasarawa State.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8f2eb"/><stop offset="1" stop-color="#c3dfcd"/></linearGradient>
+  </defs>
+  <rect width="960" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="792" cy="103" r="58" fill="#f2a71b" opacity=".8"/>
+  <path d="M0 330 173 236l140 82 164-116 151 93 132-60 200 90v155H0Z" fill="#b3d2bd"/>
+  <path d="M0 395 159 330l173 48 143-66 177 58 152-53 156 51v112H0Z" fill="#82ae91"/>
+  <path d="M129 296v-83h104v83m-119 0h135M154 213v-42h54v42" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" opacity=".8"/>
+  <circle cx="181" cy="158" r="18" fill="#1e8a5b"/>
+  <ellipse cx="485" cy="411" rx="151" ry="17" fill="#0b5d45" opacity=".16"/>
+  <path d="M420 248c-4-50 21-77 65-77s68 27 64 77l-5 42H425Z" fill="#302019"/>
+  <ellipse cx="485" cy="238" rx="44" ry="53" fill="#8a5033"/>
+  <path d="M442 223c4-44 21-65 54-65s50 20 54 50c-21-3-40-14-56-32-11 20-28 36-52 47Z" fill="#36231a"/>
+  <path d="m424 292-51 98h221l-48-98-31 21h-61Z" fill="#fff"/>
+  <path d="m461 304 24 19 24-19 18 86h-84Z" fill="#1e8a5b"/>
+  <rect x="412" y="331" width="150" height="72" rx="10" fill="#263e35"/>
+  <rect x="422" y="340" width="130" height="53" rx="5" fill="#0b5d45"/>
+  <path d="M442 377h20v-18h20v18h20v-28h20v28h13" fill="none" stroke="#f2a71b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m401 401 174 0 24 15H377Z" fill="#52685c"/>
+  <g fill="#fff" opacity=".75"><circle cx="733" cy="251" r="18"/><circle cx="806" cy="294" r="11"/><circle cx="689" cy="324" r="9"/></g>
+  <path d="m729 248 10 0m-5-5v10" stroke="#1e8a5b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M706 361h151" stroke="#0b5d45" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+</svg>
