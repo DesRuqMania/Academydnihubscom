@@ -1,7 +1,8 @@
+
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/dnihubs1/academy-new
+    - export DEPLOYPATH="$HOME/academy-new"
     - /bin/mkdir -p "$DEPLOYPATH"
     - /bin/cp -R database php public scripts views-php "$DEPLOYPATH/"
     - /bin/cp .htaccess composer.json "$DEPLOYPATH/"
